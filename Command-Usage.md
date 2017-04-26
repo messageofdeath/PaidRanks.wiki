@@ -6,7 +6,7 @@ Command usage is printed in chat whenever invalid arguments are provided.
 |/paidranks     |/pr       |
 |/rankup        |/ru       |
 
-# Commands Overview
+# Commands Overview[Test](#test)
 **Arguments Key:**
 - `<required>` - you are required to respond to this argument while running the command
 - `<optional>` - you are not required to have an input while running the command
@@ -34,7 +34,7 @@ Command usage is printed in chat whenever invalid arguments are provided.
 - /pr ladder list
 
 ### Rank (/pr rank...)
-- /pr rank add \<ladderName\> \<rankName\> \<perm(noPerm)\> \<price\> [Test](#test)
+- /pr rank add \<ladderName\> \<rankName\> \<perm(noPerm)\> \<price\>
 - /pr rank remove \<ladderName\> \<rankName\>
 - /pr rank move \<ladderName\> \<rankName\> \<ID\>
 - /pr rank list \<ladderName\>
