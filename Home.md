@@ -1,1 +1,1 @@
-`PaidRanks Wiki`
+# PaidRanks Wiki
