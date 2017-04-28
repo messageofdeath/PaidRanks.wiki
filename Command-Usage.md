@@ -34,7 +34,7 @@ Command usage is printed in chat whenever invalid arguments are provided.
 - /pr ladder list
 
 ### Rank (/pr rank...)
-- [/pr rank add \<ladderName\> \<rankName\> \<perm(noPerm)\> \<price\>](/pr-rank-add-\<ladderName\>-\<rankName\>-\<perm(noPerm)\>-\<price\>)
+- [/pr rank add \<ladderName\> \<rankName\> \<perm(noPerm)\> \<price\>] (/pr-rank-add-\<ladderName\>-\<rankName\>-\<perm(noPerm)\>-\<price\>)
 - /pr rank remove \<ladderName\> \<rankName\>
 - /pr rank move \<ladderName\> \<rankName\> \<ID\>
 - /pr rank list \<ladderName\>
