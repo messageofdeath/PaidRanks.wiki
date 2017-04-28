@@ -28,15 +28,13 @@ Command usage is printed in chat whenever invalid arguments are provided.
 - /pr reload ranks
 
 ### Ladder (/pr ladder...)
-- /pr ladder create \<ladderName\> \<defaultLadder(true/false)\> \<requiresRank(true/false)\>
+- /pr ladder create \<ladderName\> [context...]
 - /pr ladder remove \<ladderName\>
 - /pr ladder default \<ladderName\>
 - /pr ladder list
 
 ### Rank (/pr rank...)
-- [/pr rank add \<ladderName\> \<rankName\> \<perm(noPerm)\> \<price\>] (/pr-rank-add-\<ladderName\>-\<rankName\>-\<perm(noPerm)\>-\<price\>)
+- /pr rank add \<ladderName\> \<rankName\> [context...]
 - /pr rank remove \<ladderName\> \<rankName\>
 - /pr rank move \<ladderName\> \<rankName\> \<ID\>
 - /pr rank list \<ladderName\>
-
-### /pr rank add \<ladderName\> \<rankName\> \<perm(noPerm)\> \<price\>
